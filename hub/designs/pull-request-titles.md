@@ -4,7 +4,7 @@
 
 ## Context
 
-- Default branches take merge commits only (the `Default branch` ruleset allows only `merge`, and its merge queue merges with `MERGE`), and every repository sets `merge_commit_title = "PR_TITLE"` (`terraform/github` in `infra`). The title becomes the merge commit's subject, and GitHub appends ` (#123)`.
+- Default branches take merge commits only (the `Default branch` ruleset allows only `merge`, and its merge queue merges with `MERGE`), and every repository sets `merge_commit_title = "PR_TITLE"` ([root github](../../infra/terraform/github.md)). The title becomes the merge commit's subject, and GitHub appends ` (#123)`.
 - A merge keeps the commits it brings in, each with a Conventional subject, so a Conventional title repeats them. From `docs`, before this change:
 
   ```text
