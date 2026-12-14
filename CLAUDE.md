@@ -25,5 +25,5 @@ Knowledge base of the `arikkfir-org` hub, served with every other repository's `
 
 - The site is composed from every repository ([design](hub/designs/docs-site-composition.md)): this repository's whole tree and each other repository's `docs/`, in one URL space. A path belongs to the first repository that publishes it.
 - The organization pipelines in `tooling` (`docs-site/`) check and publish every repository. `docs` (check `Docs`) runs on pull requests and merge groups: relative links must resolve against the composed site, and no path may collide with another repository's. `docs-publish` mirrors `main` to this repository's layer.
-- `delivery` (`platform/docs`) serves the layers with Caddy and renders Markdown on request.
+- Root `docs` of `kfirs/infra` on cobranch.app (`kubernetes/docs`) serves the layers with Caddy and renders Markdown on request.
 - `.tekton/ci.yaml` (pipeline `ci`) checks nothing; it reports the required `Continuous Integration` check.
