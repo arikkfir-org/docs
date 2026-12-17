@@ -125,7 +125,7 @@ pipeline or render scripts of its own, and nothing pushes to its `main` directly
 - **Pull requests:** the `Docs` check runs as `docs-reader`, which can list the bucket's object names but can't read or
   write objects. That is all this design gives a branch other than `main`. Access that other pull request pipelines
   already have, such as `infra`'s `ci-infra-plan`, is unchanged
-  (infra's [IAM](../../infra/terraform/gcp.md#iam)).
+  (kfirs/infra's [IAM](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md#iam)).
 - **Rendering:** documents can contain raw HTML, which is rendered as written, as pandoc did. The site stays behind the
   hub's sign-in, and only organization repositories publish.
 - **Public exception:** `legal.kfirs.com`, on the public gateway, serves only the exact paths `/privacy.html`,
