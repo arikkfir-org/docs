@@ -60,7 +60,7 @@ code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fo
 <h1>arikkfir-org hub</h1>
 <p class="lede">A personal development hub on one private GKE cluster in <code>me-west1</code>. Terraform provisions it,
 Argo CD runs it from Git, Octomaton turns GitHub events into Tekton pipelines, and everything internal sits behind a
-single sign-in. Names: infra's <a href="../infra/terraform/gcp.md.html">GCP root</a> and delivery's <a href="../delivery/platform.md.html">platform</a>. Bring-up: <a href="../infra/runbooks/bootstrap.md.html">runbook</a>.</p>
+single sign-in. Names: kfirs/infra's <a href="https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md">GCP root</a> and delivery's <a href="../delivery/platform.md.html">platform</a>. Bring-up: <a href="https://cobranch.app/kfirs/infra/blob/main/docs/runbooks/bootstrap.md">runbook</a>.</p>
 
 <figure>
 <svg viewBox="0 0 1200 700" role="img" aria-labelledby="map-title">
@@ -88,9 +88,9 @@ single sign-in. Names: infra's <a href="../infra/terraform/gcp.md.html">GCP root
   <text class="s" x="666" y="92">declared users only</text>
 
   <rect class="box" x="910" y="20" width="270" height="100" rx="10"/>
-  <text class="t" x="926" y="46">Terraform · infra</text>
-  <text class="s" x="926" y="70">gcp → argocd → github → keycloak</text>
-  <text class="s" x="926" y="92">cloud, cluster, repos, rulesets</text>
+  <text class="t" x="926" y="46">Terraform · kfirs/infra</text>
+  <text class="s" x="926" y="70">gcp, github, keycloak, namecheap</text>
+  <text class="s" x="926" y="92">argocd: infra, by hand</text>
 
   <!-- GCP frame -->
   <rect class="gcp" x="20" y="150" width="1160" height="530" rx="14"/>
@@ -142,7 +142,7 @@ single sign-in. Names: infra's <a href="../infra/terraform/gcp.md.html">GCP root
   <text class="t" x="266" y="471">Platform services</text>
   <text class="s" x="266" y="497">External Secrets · cert-manager · Gateway API · KEDA · NATS + NACK · Reloader</text>
 
-  <!-- Each pool is tainted so that only its own workloads run there (infra's root gcp, node pools). -->
+  <!-- Each pool is tainted so that only its own workloads run there (kfirs/infra's root gcp, node pools). -->
   <rect class="box" x="250" y="546" width="207" height="94" rx="8"/>
   <text class="t" x="266" y="571">system node pool</text>
   <text class="s" x="266" y="594">e2-standard-4 · on-demand</text>
@@ -267,7 +267,8 @@ single sign-in. Names: infra's <a href="../infra/terraform/gcp.md.html">GCP root
 <table>
   <thead><tr><th>Repository</th><th>Holds</th><th>Design</th></tr></thead>
   <tbody>
-    <tr><td><a href="https://github.com/arikkfir-org/infra">infra</a></td><td>Terraform: GCP, GitHub repositories and rulesets, Argo CD bootstrap</td><td><a href="../infra/terraform/gcp.md.html">the Terraform roots</a></td></tr>
+    <tr><td><a href="https://github.com/arikkfir-org/infra">infra</a></td><td>Terraform: Argo CD bootstrap</td><td><a href="../infra/terraform/argocd.md.html">root argocd</a></td></tr>
+    <tr><td><a href="https://cobranch.app/kfirs/infra">kfirs/infra</a> (on cobranch.app)</td><td>Terraform: GCP, GitHub repositories and rulesets, Keycloak, Namecheap; the hub's shared workloads</td><td><a href="https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md">the Terraform roots</a></td></tr>
     <tr><td><a href="https://github.com/arikkfir-org/delivery">delivery</a></td><td>Argo CD applications: Argo CD, cobranch.app and its previews, Fin</td><td><a href="../infra/terraform/argocd.md.html">Argo CD's bootstrap</a>, <a href="../delivery/designs/phase-3-ingress-and-auth.md.html">phase 3</a></td></tr>
     <tr><td><a href="https://github.com/arikkfir-org/octomaton">octomaton</a></td><td>The CI orchestrator (Go)</td><td><a href="../octomaton/designs/phase-2-octomaton.md.html">phase 2</a></td></tr>
     <tr><td><a href="https://github.com/arikkfir-org/docs">docs</a></td><td>This knowledge base; with every repository's <code>docs/</code>, the docs site</td><td><a href="designs/phase-0-documentation.md.html">phase 0</a>, <a href="designs/docs-site-composition.md.html">docs site</a></td></tr>
