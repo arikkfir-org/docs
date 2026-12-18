@@ -73,12 +73,12 @@ Each language keeps its own casing: `sourceCount` in Go and JavaScript, `source_
 1. This rule merges. `arikkfir-reviewer` reads `CONTRIBUTING.md` from `main`, so it applies the rule to new code from that merge. Claude Code sessions apply it once a pull request to `tooling` has copied the page into their bundle.
 2. Existing names are renamed by Linear project "Names say what they hold", cheapest first:
 
-   | Wave | What                                                                                                                              | Risk                                                                                         |
-   |------|-----------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
-   | 1A   | `infra` and `delivery`: locals, script variables, policies' CEL variables                                                         | None beyond a missed reference                                                               |
-   | 1B   | `cobranch`'s internal names: Go, query names, the Console, chart templates                                                        | Compile-checked, but for the Console, checked on its preview                                 |
-   | 2    | `cobranch`'s database columns, in a migration; chart values and environment variables, with cobranch.app's values in `delivery`   | Old pods meet the new schema during a rollout; an installation that sets an old value breaks |
-   | 3    | `cobranch`'s REST, GraphQL and `/cobranch.yaml` names, with the `/cobranch.yaml` files of the repositories hosted on cobranch.app | Breaks every client; only Cobranch itself is one today                                       |
+   | Wave | What                                                                                                                               | Risk                                                                                         |
+   |------|------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+   | 1A   | `infra` and `delivery`: locals, script variables, policies' CEL variables                                                          | None beyond a missed reference                                                               |
+   | 1B   | `cobranch`'s internal names: Go, query names, the Console, chart templates                                                         | Compile-checked, but for the Console, checked on its preview                                 |
+   | 2    | `cobranch`'s database columns, in a migration; chart values and environment variables, with cobranch.app's values in `kfirs/infra` | Old pods meet the new schema during a rollout; an installation that sets an old value breaks |
+   | 3    | `cobranch`'s REST, GraphQL and `/cobranch.yaml` names, with the `/cobranch.yaml` files of the repositories hosted on cobranch.app  | Breaks every client; only Cobranch itself is one today                                       |
 
 3. Left as they are: names whose rename would replace a live object that grants, policies or other repositories refer to (a namespace, a label that admission keys on), unless the owner decides otherwise.
 
