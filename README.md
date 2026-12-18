@@ -10,10 +10,10 @@ of work gets a visual design document in the repository it changes.
 - [Hub overview](hub/overview.html): the whole platform on one page
 - The hub's names, addresses, identities and permissions, each in the pages of the repository that creates it: kfirs/infra's
   [GCP](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md), [GitHub](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/github.md) and [Keycloak](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/keycloak.md)
-  roots, delivery's [platform](delivery/platform.md), Octomaton's [deployment](octomaton/designs/deployment.md) and
+  roots and its [platform](https://cobranch.app/kfirs/infra/blob/main/docs/platform.md), Octomaton's [deployment](octomaton/designs/deployment.md) and
   Fin's [environments](fin/designs/environments.md)
 - [Bootstrap runbook](https://cobranch.app/kfirs/infra/blob/main/docs/runbooks/bootstrap.md): bringing the hub up from nothing
-- [Octomaton rename runbook](delivery/runbooks/octomaton-rename.md): the one-off move from Octomatron to Octomaton
+- [Octomaton rename runbook](https://cobranch.app/kfirs/infra/blob/main/docs/runbooks/octomaton-rename.md): the one-off move from Octomatron to Octomaton
 - [Contributing](CONTRIBUTING.md): commits, pull requests, Linear, design docs
 
 Designs:
@@ -25,7 +25,7 @@ Designs:
 | 1 | Foundations: the Terraform roots [gcp](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md), [argocd](infra/terraform/argocd.md), [github](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/github.md) and [keycloak](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/keycloak.md) |
 | 2 | [Octomaton](octomaton/designs/phase-2-octomaton.md) |
 | 2 | [octomaton.dev: domain, webhook and Go module](octomaton/designs/octomaton-dev.md) |
-| 3 | [Ingress and authentication](delivery/designs/phase-3-ingress-and-auth.md) |
+| 3 | [Ingress and authentication](https://cobranch.app/kfirs/infra/blob/main/docs/designs/phase-3-ingress-and-auth.md) |
 | 4 | [Docs site](hub/designs/phase-4-docs-site.md), replaced by the composition below |
 | 4 | [Docs site composition: one URL space from every repository](hub/designs/docs-site-composition.md) |
 | 5 | [Claude Code tooling](tooling/designs/phase-5-tooling.md) |
