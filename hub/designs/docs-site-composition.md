@@ -124,7 +124,7 @@ pipeline or render scripts of its own, and nothing pushes to its `main` directly
   its prefix.
 - **Pull requests:** the `Docs` check runs as `docs-reader`, which can list the bucket's object names but can't read or
   write objects. That is all this design gives a branch other than `main`. Access that other pull request pipelines
-  already have, such as `fin`'s `ci-fin-preview`, is unchanged
+  already have is unchanged
   (kfirs/infra's [IAM](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md#user-content-iam)).
 - **Rendering:** documents can contain raw HTML, which is rendered as written, as pandoc did. The site stays behind the
   hub's sign-in, and only organization repositories publish.
