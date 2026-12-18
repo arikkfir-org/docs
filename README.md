@@ -22,7 +22,7 @@ Designs:
 | --- | --- |
 | 0 | [Documentation](hub/designs/phase-0-documentation.md) |
 | 0 | [Each repository owns its docs](hub/designs/docs-ownership.md) |
-| 1 | Foundations: the Terraform roots [gcp](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md), [argocd](infra/terraform/argocd.md), [github](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/github.md) and [keycloak](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/keycloak.md) |
+| 1 | Foundations: the Terraform roots [gcp](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md), argocd (gone with Argo CD), [github](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/github.md) and [keycloak](https://cobranch.app/kfirs/infra/blob/main/docs/terraform/keycloak.md) |
 | 2 | [Octomaton](octomaton/designs/phase-2-octomaton.md) |
 | 2 | [octomaton.dev: domain, webhook and Go module](octomaton/designs/octomaton-dev.md) |
 | 3 | [Ingress and authentication](https://cobranch.app/kfirs/infra/blob/main/docs/designs/phase-3-ingress-and-auth.md) |
