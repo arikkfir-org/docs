@@ -88,8 +88,8 @@ single sign-in. Names: kfirs/infra's <a href="https://cobranch.app/kfirs/infra/b
   <text class="s" x="666" y="92">declared users only</text>
 
   <rect class="box" x="910" y="20" width="270" height="100" rx="10"/>
-  <text class="t" x="926" y="46">Terraform · kfirs/infra</text>
-  <text class="s" x="926" y="70">gcp, github, keycloak, namecheap</text>
+  <text class="t" x="926" y="46">kfirs/infra · cobranch.app</text>
+  <text class="s" x="926" y="70">Terraform and cluster roots</text>
   <text class="s" x="926" y="92">delivered by Cobranch</text>
 
   <!-- GCP frame -->
@@ -213,11 +213,8 @@ single sign-in. Names: kfirs/infra's <a href="https://cobranch.app/kfirs/infra/b
   <path class="arrow dash" d="M910,466 H940 V226 H948" marker-end="url(#arrow)"/>
   <path class="arrow dash" d="M910,486 H948" marker-end="url(#arrow)"/>
 
-  <path class="arrow ok" d="M360,100 H376 V180 H600 V228" marker-end="url(#arrow)"/>
-  <text class="l" x="528" y="196">GitOps sync</text>
-
   <path class="arrow" d="M1045,120 V148" marker-end="url(#arrow)"/>
-  <text class="l" x="1052" y="140">provisions</text>
+  <text class="l" x="1052" y="140">provisions, deploys</text>
 </svg>
 </figure>
 
@@ -267,7 +264,7 @@ single sign-in. Names: kfirs/infra's <a href="https://cobranch.app/kfirs/infra/b
 <table>
   <thead><tr><th>Repository</th><th>Holds</th><th>Design</th></tr></thead>
   <tbody>
-    <tr><td><a href="https://github.com/arikkfir-org/infra">infra</a></td><td>Nothing since 2026-12-18: its Terraform moved to <code>kfirs/infra</code></td><td><a href="../infra/terraform/argocd.md.html">root argocd</a>, a record</td></tr>
+    <tr><td><a href="https://github.com/arikkfir-org/infra">infra</a></td><td>No Terraform since 2026-12-18: roots gcp, github, keycloak and namecheap moved to <code>kfirs/infra</code>, and root argocd went with Argo CD</td><td><a href="../infra/terraform/argocd.md.html">root argocd</a>, a record</td></tr>
     <tr><td><a href="https://cobranch.app/kfirs/infra">kfirs/infra</a> (on cobranch.app)</td><td>Terraform: GCP, GitHub repositories and rulesets, Keycloak, Namecheap; the hub's shared workloads and cobranch.app</td><td><a href="https://cobranch.app/kfirs/infra/blob/main/docs/terraform/gcp.md">the Terraform roots</a></td></tr>
     <tr><td><a href="https://github.com/arikkfir-org/delivery">delivery</a></td><td>Nothing since Argo CD went on 2026-12-18</td><td><a href="../infra/terraform/argocd.md.html">Argo CD's bootstrap</a>, a record, <a href="https://cobranch.app/kfirs/infra/blob/main/docs/designs/phase-3-ingress-and-auth.md">phase 3</a></td></tr>
     <tr><td><a href="https://github.com/arikkfir-org/octomaton">octomaton</a></td><td>The CI orchestrator (Go)</td><td><a href="../octomaton/designs/phase-2-octomaton.md.html">phase 2</a></td></tr>
